@@ -1,0 +1,5 @@
+{
+  "name": "LinkedIn Post Scheduler from Google Alerts",
+  "description": "An application that uses AI to generate and schedule LinkedIn posts every third day based on the content of your Google Alerts.",
+  "requestFramePermissions": []
+}
